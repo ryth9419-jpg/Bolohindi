@@ -1,0 +1,8 @@
+#!/bin/sh
+HERE="$(dirname "$(readlink -f "$0")")"
+if ! command -v python3 >/dev/null 2>&1; then
+  notify-send "Bolo! Hindi" "python3 is needed but was not found." 2>/dev/null
+  echo "python3 is needed but was not found." >&2
+  exit 1
+fi
+exec python3 "$HERE/usr/share/bolo-hindi/bolo.py" "$@"

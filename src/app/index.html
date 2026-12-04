@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bolo! Hindi</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<aside id="side">
+  <div class="logo"><span class="logo-mark">बो</span><div><b>Bolo!</b> Hindi<small>Learn Hindi, one week at a time</small></div></div>
+  <nav id="nav">
+    <button data-v="home">🏠 <span>Home</span></button>
+    <button data-v="course">🗺️ <span>Course</span></button>
+    <button data-v="review">🔁 <span>Review</span><em id="dueBadge"></em></button>
+    <button data-v="games">🎮 <span>Games</span></button>
+    <button data-v="dict">🔎 <span>Dictionary</span></button>
+    <button data-v="stars">⭐ <span>Phrasebook</span></button>
+    <button data-v="guide">🔤 <span>Sounds guide</span></button>
+    <button data-v="stats">📊 <span>Progress</span></button>
+    <button data-v="settings">⚙️ <span>Settings</span></button>
+  </nav>
+  <div class="side-foot" id="sideFoot"></div>
+</aside>
+<div id="wrap">
+  <header id="top">
+    <button class="chip music-btn" id="tMusic" title="Turn calming music on">🔇 Music off</button>
+    <div class="chip" id="tStreak" title="Day streak">🔥 0</div>
+    <div class="chip" id="tXp" title="Experience points">⭐ 0 XP</div>
+    <div class="chip" id="tLevel" title="Your level">🎖️ Lv 1</div>
+    <div class="goal" title="Today's goal"><span id="tGoalTxt">0/20</span><div class="goalbar"><i id="tGoal"></i></div></div>
+  </header>
+  <main id="main"><div class="loading">Loading…</div></main>
+</div>
+<div id="toast"></div>
+<div id="burst"></div>
+<script src="data.js"></script>
+<script src="usage.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

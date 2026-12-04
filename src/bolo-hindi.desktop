@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Bolo! Hindi
+Comment=Learn Hindi step by step over a year
+Exec=bolo-hindi
+Icon=bolo-hindi
+Categories=Education;Languages;
+Terminal=false
